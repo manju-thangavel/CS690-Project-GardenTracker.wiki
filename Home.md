@@ -1,5 +1,21 @@
 Welcome to the CS690-Project-GardenTracker wiki!
 
+### Scenario: A Day in the Life of Hana
+* Morning - 
+Hana steps into her backyard to check on her vegetable garden. The tomato plants look healthy, but the basil seems to be struggling. “Did I water it yesterday?” she wonders, touching the dry soil.
+She grabs her notebook but finds it’s filled with random gardening notes that aren’t helpful for today.
+* Late Morning - 
+At the garden center, Hana buys a few new pots and some fertilizer. While browsing, she sees a sign about pruning schedules for roses. “I think I’m supposed to prune mine soon, but I’ll have to double-check,” she thinks.
+Hana tries to recall when she last pruned her plants but realizes she didn’t write it down.
+* Lunch - 
+Over lunch, Hana chats with her friend Luca, who is also a gardening enthusiast. “I log everything—watering, pruning, planting dates—in an app,” Luca says. “It keeps me from guessing all the time.”
+Hana nods, thinking it would be helpful to track her garden tasks, but she worries it might be too much work.
+* Afternoon - 
+Back home, Hana notices that her zucchini plant has new flowers. She wants to remember the date so she can estimate when the vegetables will be ready, but she doesn’t know where to write it down.
+“I wish I had an organized way to track everything,” she mutters, reaching for another sticky note that will probably get lost.
+* Evening - 
+As she sits down to relax, Hana reflects on her garden. “It’s so rewarding, but it’s hard to keep track of what needs to be done and when,” she thinks. She resolves to find a better way to manage her garden care.
+
 ### Business Requirement
 We create a software that helps the user to track their regular garden activities and set reminders.
 The software should also allow user to view their reminders and past activity history.
