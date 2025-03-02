@@ -1,0 +1,1 @@
+Use dotnet version 8 and produce a console project as the user interface.
