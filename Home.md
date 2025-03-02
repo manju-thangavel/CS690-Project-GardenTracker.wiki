@@ -50,6 +50,3 @@ The software should also allow user to view their reminders and past activity hi
 
 This non-functional requirement is applicable for all use cases:
 [NFR - The user interface should be easy for the user.](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/22)
-
-### Constraints 
-Use dotnet version 8 and produce a console project as the user interface.
