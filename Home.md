@@ -2,6 +2,7 @@ Welcome to the CS690-Project-GardenTracker wiki!
 
 ### Business Requirement
 We create a software that helps the user to track their regular garden activities and set reminders.
+The software should also allow user to view their reminders and past activity history.
 
 ### Use Cases
 * UC1: User has options to select logging, checking reminders or viewing history of activities. 
