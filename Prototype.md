@@ -12,5 +12,5 @@
 ![image](https://github.com/user-attachments/assets/127a3fd0-336e-4dd4-b40d-48d3edf9421a)
 
 ### UC5: Add / remove plants. 
-![image](https://github.com/user-attachments/assets/297ed6eb-4eff-4d1b-93b2-72b158774c15)
+![image](https://github.com/user-attachments/assets/9489c41d-ae2a-493d-ab36-e9e14ccc5677)
 
