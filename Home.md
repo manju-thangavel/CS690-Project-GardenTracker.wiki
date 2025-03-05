@@ -50,5 +50,8 @@ The software should also allow user to view their reminders and past activity hi
   * [FR3 – The system should add or delete the plant from datastore based on user input.](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/20)
   * [FR4 - User can choose to do other actions or exit application.](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/21)
 
-This non-functional requirement is applicable for all use cases:
-[NFR - The user interface should be easy for the user.](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/22)
+These non-functional requirement are applicable for all use cases:
+  * [NFR - The user interface should be easy for the user.](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/22)
+  * [NFR - Security ](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/33)
+  * [NFR - Portability](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/32)
+  * [NFR - Performance](https://github.com/manju-thangavel/CS690-Project-GardenTracker/issues/31)
