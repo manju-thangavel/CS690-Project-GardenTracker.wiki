@@ -5,7 +5,7 @@ This document is to show how to run and use a running application.
 
 ### Usage
 
-**v2.0.0**
+**v3.0.0** / **v2.0.0**
 
 For the first time user, you will be presented with registration details.
   * ![image](https://github.com/user-attachments/assets/6bb2d28f-e9d8-4f1e-8ac6-e2d5bc7006fb)
